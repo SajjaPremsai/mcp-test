@@ -1,0 +1,23 @@
+[project]
+name = "mcp-test"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "SajjaPremsai", email = "sajjapremsai8938@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.26.0,<2.0.0",
+    "uvicorn>=0.41.0,<0.42.0"
+]
+
+[tool.poetry]
+packages = [{ include = "mcp_test", from = "src" }]
+
+[project.scripts]
+app = "mcp_test.app:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
